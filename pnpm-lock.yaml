@@ -25,6 +25,7 @@ overrides:
   minimatch@^10: ^11.0.1
   tar@<8.0.2: '>=8.0.2 <9'
   css-what: ^8.1.0
+  semver@^7: ^7.8.6
 
 importers:
 
@@ -3849,11 +3850,6 @@ packages:
     resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
 
-  semver@7.7.4:
-    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -4531,7 +4527,7 @@ snapshots:
       '@angular-eslint/eslint-plugin-template': 21.4.0(@angular-eslint/template-parser@21.4.0(eslint@9.39.5)(typescript@5.9.3))(@typescript-eslint/types@8.75.0)(@typescript-eslint/utils@8.75.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)
       '@angular/cli': 21.2.33(@types/node@26.6.12)(chokidar@5.0.0)
       ignore: 7.0.5
-      semver: 7.7.4
+      semver: 7.8.6
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
       - '@angular-eslint/template-parser'
@@ -4580,7 +4576,7 @@ snapshots:
       piscina: 5.4.0
       rolldown: 1.0.0-rc.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       sass: 1.97.3
-      semver: 7.7.4
+      semver: 7.8.6
       source-map-support: 0.5.21
       tinyglobby: 0.2.15
       tslib: 2.9.1
@@ -4628,7 +4624,7 @@ snapshots:
       npm-package-arg: 13.0.2
       pacote: 21.5.1
       parse5-html-rewriting-stream: 8.0.0
-      semver: 7.7.4
+      semver: 7.8.6
       yargs: 18.2.0
       zod: 4.6.6
     transitivePeerDependencies:
@@ -5357,7 +5353,7 @@ snapshots:
 
   '@npmcli/fs@5.0.0':
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   '@npmcli/git@7.0.2':
     dependencies:
@@ -5367,7 +5363,7 @@ snapshots:
       lru-cache: 11.6.0
       npm-pick-manifest: 11.0.3
       proc-log: 6.1.0
-      semver: 7.7.4
+      semver: 7.8.6
       which: 6.0.1
 
   '@npmcli/installed-package-contents@4.0.0':
@@ -5384,7 +5380,7 @@ snapshots:
       hosted-git-info: 9.0.3
       json-parse-even-better-errors: 5.0.0
       proc-log: 6.1.0
-      semver: 7.7.4
+      semver: 7.8.6
       spdx-expression-parse: 4.0.0
 
   '@npmcli/promise-spawn@9.0.3':
@@ -7282,7 +7278,7 @@ snapshots:
       '@babel/parser': 7.29.19
       '@istanbuljs/schema': 0.1.6
       istanbul-lib-coverage: 3.2.2
-      semver: 7.7.4
+      semver: 7.8.6
 
   istanbul-lib-report@3.0.1:
     dependencies:
@@ -7777,7 +7773,7 @@ snapshots:
       graceful-fs: 4.2.12
       nopt: 9.0.0
       proc-log: 6.1.0
-      semver: 7.7.4
+      semver: 7.8.6
       tar: 8.1.8
       tinyglobby: 0.2.17
       undici: 8.14.1
@@ -7797,7 +7793,7 @@ snapshots:
 
   npm-install-checks@8.0.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.6
 
   npm-normalize-package-bin@5.0.0: {}
 
@@ -7805,7 +7801,7 @@ snapshots:
     dependencies:
       hosted-git-info: 9.0.3
       proc-log: 6.1.0
-      semver: 7.7.4
+      semver: 7.8.6
       validate-npm-package-name: 7.0.2
 
   npm-packlist@10.0.4:
@@ -7818,7 +7814,7 @@ snapshots:
       npm-install-checks: 8.0.0
       npm-normalize-package-bin: 5.0.0
       npm-package-arg: 13.0.2
-      semver: 7.7.4
+      semver: 7.8.6
 
   npm-registry-fetch@19.1.1:
     dependencies:
@@ -8323,8 +8319,6 @@ snapshots:
   semver@5.7.3: {}
 
   semver@6.3.2: {}
-
-  semver@7.7.4: {}
 
   semver@7.8.6: {}
 
